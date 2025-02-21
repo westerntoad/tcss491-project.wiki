@@ -1,0 +1,1 @@
+A collective page for all enemies in Grandmas VS Unhappiness.
