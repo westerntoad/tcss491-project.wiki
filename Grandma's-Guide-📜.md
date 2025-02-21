@@ -1,10 +1,12 @@
+
+
 ![Mary_Yott](https://github.com/user-attachments/assets/2077c8d0-79e1-46b6-8964-51f2c5421d9a)
 
 # Mary Yott
 
 The protagonist and player character of Grandmas VS Unhappiness. She likes birdwatching, gardening, and tea.
 
-## Base Stats:
+### Base Stats:
 
  HP (Health Points) = 3
 
