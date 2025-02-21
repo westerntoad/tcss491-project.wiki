@@ -6,7 +6,7 @@ Overview of all recruitable grandmas in Grandmas VS Unhappiness.📜
 
 The protagonist and player character of Grandmas VS Unhappiness. She likes birdwatching, gardening, and tea.
 
-### Base Stats:
+**Base Stats**:
 
  HP (Health Points) = 3
 
@@ -27,7 +27,7 @@ The first recruitable character of Grandmas VS Unhappiness. She's a cat lady who
 
 Signature Catchphrase: Y’like cats?
 
-### Base Stats:
+**Base Stats**:
 
  HP (Health Points) = 1
 
@@ -45,7 +45,7 @@ Signature Catchphrase: Y’like cats?
 
 The second recruitable character of Grandmas VS Unhappiness. She's a rogue knitting warrior who uses knitting-based attacks.🧶 
 
-### Base Stats:
+**Base Stats**:
 
  HP (Health Points) = 2
 
@@ -63,7 +63,7 @@ The second recruitable character of Grandmas VS Unhappiness. She's a rogue knitt
 
 The third recruitable character of Grandmas VS Unhappiness. She's cheery and pun-loving with a passion for bingo.
 
-### Base Stats:
+**Base Stats**:
 
  HP (Health Points) = 1
 
@@ -81,7 +81,7 @@ The third recruitable character of Grandmas VS Unhappiness. She's cheery and pun
 
 The fourth and final recruitable character of Grandmas VS Unhappiness. She's a master wizard in the kitchen using baking-based moves. 🍞 
 
-### Base Stats:
+**Base Stats**:
 
  HP (Health Points) = 5
 
