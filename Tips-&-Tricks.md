@@ -1,3 +1,9 @@
+## General Controls
+WASD/Arrow Keys: Move the Player
+X: Show or Hide the Party
+Z: Interact
+H: Toggle the Controls of the HUD
+
 ## Party Controls
 
 To check your party, click on X
