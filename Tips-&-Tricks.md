@@ -22,3 +22,23 @@ In your party, all Grandmas that you have recruited appear with the following st
 Grandmas Vs. Unhappiness uses a point allocation system called Adoration. It takes a different amount of Adoration to level up each character. 
 
 Tip: You can add or remove Adoration from any Grandma also which reflects in your total Adoration!
+
+Level Up to        Amount of Adoration Needed to Level Up
+    2                               2
+    3                               3
+    4                               4
+    5                               5
+    6                               7
+    7                               10
+    8                               13
+    9                               17
+    10                              21
+    11                              25
+    12                              30
+    13                              40
+    14                              50
+    15                              130
+    16                              170
+    17                              220
+    18                              280
+    19                              350
