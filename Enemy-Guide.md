@@ -6,6 +6,18 @@ A collective page for all enemies in Grandmas VS Unhappiness.
 
 A Chapter 1, L0neb0ne is a dog who's abandoned looking for a loving family to call its own.
 
+# D3ar13ss
+
+![D3ar13ss](https://github.com/user-attachments/assets/df9b935f-4c44-4945-952d-8162de9570be)
+
+A Chapter 1 enemy, D3ar13ss has lost all its heart and searches for the hope and dreams it once had.
+
+# 0blivi5k
+
+![0blivi5k](https://github.com/user-attachments/assets/5ebbbf46-2bac-4859-91be-503e00e33608)
+
+A Chapter 1 enemy, 0blivi5k is a bird that searches for its flock as its lot in oblivion.
+
 # D3pr3ss0
 
 ![D3pr3ss0](https://github.com/user-attachments/assets/ddc5b001-aeab-4492-8f62-f021a12a2a2a)
