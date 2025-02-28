@@ -16,7 +16,7 @@ A Chapter 1 enemy, D3ar13ss has lost all its heart and searches for the hope and
 
 ![0blivi5k](https://github.com/user-attachments/assets/5ebbbf46-2bac-4859-91be-503e00e33608)
 
-A Chapter 1 enemy, 0blivi5k is a bird that searches for its flock as its lot in oblivion.
+A Chapter 1 enemy, 0blivi5k is a bird that searches for its flock as its lost in oblivion.
 
 # D3pr3ss0
 
