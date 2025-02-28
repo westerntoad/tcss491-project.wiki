@@ -50,18 +50,18 @@ A Chapter 2 enemy, 0v3rw0rk3d has been on the work speedrun its entire career co
 
 # Dr0p13t
 
-![Dr0p13t](https://github.com/user-attachments/assets/e7606a07-19b5-4141-9094-6d41b9e1b47d)
+![dr0p13t](https://github.com/user-attachments/assets/50f9e38c-fa51-42b1-ba7f-a7bc09e59560)
 
 Originally planned for Chapter 3, Dr0p13t is a tear filled with sadness looking for the chance to turn into a drop of joy.
 
 # Wan3ch1m3
 
-![Wan3ch1m3](https://github.com/user-attachments/assets/160345e6-2436-4ed7-b5ec-8aa9de930509)
+![Wan3ch1m3](https://github.com/user-attachments/assets/2fd8e21d-1dcd-466c-a21f-9b9b0013bafd)
 
 Originally planned for Chapter 3, Wan3ch1m3 swings in the wind longing for a calm day and to be returned to its creator.
 
 # H0p13ss
 
-![H0p13ss](https://github.com/user-attachments/assets/902d45fa-d17e-46c5-955b-4de8583d7dba)
+![H0p13ss](https://github.com/user-attachments/assets/144a845e-c17a-474c-8443-d39360b7a8ca)
 
 Originally planned for Chapter 3, H0p13ss has been in darkness whose looking for the light.
