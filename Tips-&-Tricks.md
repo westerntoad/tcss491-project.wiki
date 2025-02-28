@@ -8,6 +8,8 @@
 
 To check your party, click on X
 
+![37fc22351f354a15325e6bc7dd5572ab](https://github.com/user-attachments/assets/14a215d2-be75-4767-ad38-3bdc87df18ad)
+
 In your party, all Grandmas that you have recruited appear with the following stats:
 * Current Level (Lvl.)
 * Health Points (Hp)
