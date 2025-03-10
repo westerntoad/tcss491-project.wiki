@@ -6,6 +6,8 @@ A collective page for all enemies in Grandmas VS Unhappiness.
 
 A Chapter 1, L0neb0ne is a dog who's abandoned looking for a loving family to call its own.
 
+![lonebone](https://github.com/user-attachments/assets/3e867b85-35e7-4cbf-8225-f50c9cfd581b)
+
 # D3ar13ss
 
 ![D3ar13ss](https://github.com/user-attachments/assets/df9b935f-4c44-4945-952d-8162de9570be)
@@ -24,11 +26,15 @@ A Chapter 1 enemy, 0blivi5k is a bird that searches for its flock as its lost in
 
 A Chapter 1 initial testing sprite enemy, D3pr3ss0 is a teenage screen who's filled with sadness and looking for joy.
 
+![depresso](https://github.com/user-attachments/assets/cd9782ec-74cf-4d6b-bd6f-0cd7983b8997)
+
 # Mad@chu
 
 ![Mad@Chu](https://github.com/user-attachments/assets/19995a14-68ee-42b6-9269-67e1bef646e9)
 
-A Chapter 1 initial testing sprite enemy, Mad@chu is an angry mouse jealous of the popularity of other mice looking to gain a legacy reputation to fill the void of its obsessive blackhole ego.
+A Chapter 1 initial testing sprite enemy, Mad@chu is an angry mouse who's jealous of the popularity of other mice looking to gain a legacy reputation to fill the void of its obsessive blackhole ego.
+
+![madatchu](https://github.com/user-attachments/assets/2490c8f1-145f-4eb6-adae-d01d83b909a1)
 
 # 1nt3rn
 
