@@ -8,6 +8,8 @@ Overview of all recruitable grandmas in Grandmas VS Unhappiness.📜
 
 The protagonist and player character of Grandmas VS Unhappiness. She likes birdwatching, gardening, and tea.
 
+![MARY](https://github.com/user-attachments/assets/212f5b50-6dfd-4970-9477-45bd83b40573)
+
 **Base Stats**:
 
  HP (Health Points) = 3
@@ -29,6 +31,8 @@ The first recruitable character of Grandmas VS Unhappiness. She's a cat lady who
 
 Signature Catchphrase: Y’like cats?
 
+![VERA](https://github.com/user-attachments/assets/d40f8c52-f809-4ad6-bf95-14a1c6a826ff)
+
 **Base Stats**:
 
  HP (Health Points) = 1
@@ -46,6 +50,8 @@ Signature Catchphrase: Y’like cats?
 ![Pearl_Martinez](https://github.com/user-attachments/assets/0b4c7d86-13e2-4da8-9121-8c44c7c05acc)
 
 The second recruitable character of Grandmas VS Unhappiness. She's a rogue knitting warrior who uses knitting-based attacks.🧶 
+
+![PEARL](https://github.com/user-attachments/assets/7f4f79af-470f-4cf5-a58d-8af0db0585b2)
 
 **Base Stats**:
 
@@ -65,6 +71,8 @@ The second recruitable character of Grandmas VS Unhappiness. She's a rogue knitt
 
 The third recruitable character of Grandmas VS Unhappiness. She's cheery and pun-loving with a passion for bingo.
 
+![YE-SOON](https://github.com/user-attachments/assets/734d03d1-c48b-4fbb-9dc5-92bd84a2ebad)
+
 **Base Stats**:
 
  HP (Health Points) = 1
@@ -82,6 +90,8 @@ The third recruitable character of Grandmas VS Unhappiness. She's cheery and pun
 ![Bernice_Campbell](https://github.com/user-attachments/assets/ad0dbae7-a0d7-4066-b10c-cdf819f75d30)
 
 The fourth and final recruitable character of Grandmas VS Unhappiness. She's a master wizard in the kitchen using baking-based moves. 🍞 
+
+![BERNICE](https://github.com/user-attachments/assets/b6522147-f9de-4eab-b75c-456b808bf998)
 
 **Base Stats**:
 
