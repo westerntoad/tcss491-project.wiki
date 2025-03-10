@@ -1,5 +1,7 @@
 Overview of all recruitable grandmas in Grandmas VS Unhappiness.📜 
 
+![maryPog](https://github.com/user-attachments/assets/8f33cbdb-e539-4145-8de0-555fb6570ed5)
+
 # Mary Yott
 
 ![Mary_Yott](https://github.com/user-attachments/assets/2077c8d0-79e1-46b6-8964-51f2c5421d9a)
