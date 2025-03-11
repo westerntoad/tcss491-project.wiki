@@ -40,7 +40,7 @@ Pearl: We will support you always. If you’d like, we can meet you back at my f
 
 The player is given control of Mary and can return home. This concludes chapter 3.
 
-Chapter 4 Script
+## Chapter 4
 
 Mary and Pearl are enjoying conversation over tea at Mary’s house. Melanie knocks on the door, and Mary lets her in. A cutscene ensues:
 
