@@ -4,7 +4,7 @@ A collective page for all enemies in Grandmas VS Unhappiness.
 
 ![L0neb0ne](https://github.com/user-attachments/assets/a84b561d-ed8b-43cb-819d-027bb376d4f8)
 
-A Chapter 1 enemy, L0neb0ne is a dog who's abandoned looking for a loving family to call its own.
+A Chapter 1 enemy, L0neb0ne is a dog who has been abandoned and is looking for a loving family to call its own.
 
 ![lonebone](https://github.com/user-attachments/assets/3e867b85-35e7-4cbf-8225-f50c9cfd581b)
 
